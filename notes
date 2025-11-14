@@ -1,0 +1,14 @@
+Here is your new workflow:
+
+Activate your environment (if you haven't already):
+
+source load_env.sh
+Install all packages from your requirements file using uv:
+
+uv pip install -r requirements.txt
+This command is very fast and will install python-dotenv and tooluniverse.
+
+Going forward:
+
+To add a new package: First, install it with uv pip install <package-name>, then save it to your requirements file by running uv pip freeze > requirements.txt.
+To set up the project on a new machine: Just run source load_env.sh and then uv pip install -r requirements.txt.
